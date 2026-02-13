@@ -1,0 +1,152 @@
+{
+  "classes": [
+    {
+      "id": "class-6",
+      "name": "Class 6",
+      "nameBn": "ষষ্ঠ শ্রেণী",
+      "subjects": [
+        {
+          "id": "math-6",
+          "name": "Mathematics",
+          "nameBn": "গণিত",
+          "icon": "calculator",
+          "color": "blue",
+          "chapters": [
+            {
+              "id": "ch-1",
+              "name": "Number System",
+              "nameBn": "সংখ্যা পদ্ধতি",
+              "lessons": [
+                {
+                  "id": "lesson-1",
+                  "title": "Natural Numbers",
+                  "titleBn": "স্বাভাবিক সংখ্যা",
+                  "videoUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+                  "duration": "15:30",
+                  "steps": [
+                    {
+                      "stepNumber": 1,
+                      "title": "Understanding Natural Numbers",
+                      "titleBn": "স্বাভাবিক সংখ্যা বোঝা",
+                      "content": "Natural numbers are counting numbers starting from 1, 2, 3, and so on.",
+                      "contentBn": "স্বাভাবিক সংখ্যা হল গণনা সংখ্যা যা ১, ২, ৩ থেকে শুরু হয়।",
+                      "latex": "\\mathbb{N} = \\{1, 2, 3, 4, 5, \\ldots\\}"
+                    },
+                    {
+                      "stepNumber": 2,
+                      "title": "Properties",
+                      "titleBn": "বৈশিষ্ট্য",
+                      "content": "Natural numbers are always positive and do not include zero.",
+                      "contentBn": "স্বাভাবিক সংখ্যা সর্বদা ধনাত্মক এবং শূন্য অন্তর্ভুক্ত করে না।",
+                      "latex": "n \\in \\mathbb{N} \\implies n > 0"
+                    },
+                    {
+                      "stepNumber": 3,
+                      "title": "Example Problem",
+                      "titleBn": "উদাহরণ সমস্যা",
+                      "content": "Find the sum of first 10 natural numbers.",
+                      "contentBn": "প্রথম ১০টি স্বাভাবিক সংখ্যার যোগফল নির্ণয় করুন।",
+                      "latex": "S = \\frac{n(n+1)}{2} = \\frac{10 \\times 11}{2} = 55"
+                    }
+                  ],
+                  "quiz": {
+                    "questions": [
+                      {
+                        "id": "q1",
+                        "question": "Which of the following is NOT a natural number?",
+                        "questionBn": "নিচের কোনটি স্বাভাবিক সংখ্যা নয়?",
+                        "options": ["0", "1", "5", "10"],
+                        "optionsBn": ["০", "১", "৫", "১০"],
+                        "correctAnswer": 0,
+                        "explanation": "Zero is not a natural number. Natural numbers start from 1.",
+                        "explanationBn": "শূন্য স্বাভাবিক সংখ্যা নয়। স্বাভাবিক সংখ্যা ১ থেকে শুরু হয়।"
+                      },
+                      {
+                        "id": "q2",
+                        "question": "What is the sum of first 5 natural numbers?",
+                        "questionBn": "প্রথম ৫টি স্বাভাবিক সংখ্যার যোগফল কত?",
+                        "options": ["10", "15", "20", "25"],
+                        "optionsBn": ["১০", "১৫", "২০", "২৫"],
+                        "correctAnswer": 1,
+                        "explanation": "1 + 2 + 3 + 4 + 5 = 15",
+                        "explanationBn": "১ + ২ + ৩ + ৪ + ৫ = ১৫"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "science-6",
+          "name": "Science",
+          "nameBn": "বিজ্ঞান",
+          "icon": "flask",
+          "color": "green",
+          "chapters": [
+            {
+              "id": "ch-1",
+              "name": "Living Things",
+              "nameBn": "জীবজন্তু",
+              "lessons": [
+                {
+                  "id": "lesson-1",
+                  "title": "Characteristics of Living Things",
+                  "titleBn": "জীবের বৈশিষ্ট্য",
+                  "videoUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+                  "duration": "12:45",
+                  "steps": [
+                    {
+                      "stepNumber": 1,
+                      "title": "Movement",
+                      "titleBn": "চলাচল",
+                      "content": "All living things can move in some way.",
+                      "contentBn": "সকল জীব কোনো না কোনোভাবে চলাচল করতে পারে।"
+                    }
+                  ],
+                  "quiz": {
+                    "questions": []
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "class-7",
+      "name": "Class 7",
+      "nameBn": "সপ্তম শ্রেণী",
+      "subjects": [
+        {
+          "id": "math-7",
+          "name": "Mathematics",
+          "nameBn": "গণিত",
+          "icon": "calculator",
+          "color": "blue",
+          "chapters": []
+        }
+      ]
+    },
+    {
+      "id": "class-8",
+      "name": "Class 8",
+      "nameBn": "অষ্টম শ্রেণী",
+      "subjects": []
+    },
+    {
+      "id": "class-9",
+      "name": "Class 9",
+      "nameBn": "নবম শ্রেণী",
+      "subjects": []
+    },
+    {
+      "id": "class-10",
+      "name": "Class 10",
+      "nameBn": "দশম শ্রেণী",
+      "subjects": []
+    }
+  ]
+}
